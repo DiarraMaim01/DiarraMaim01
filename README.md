@@ -1,24 +1,14 @@
 ## Maimouna Diarra — Backend Engineer
 
-Building payment infrastructure for West African SMEs.
+Building backend systems for payment infrastructure.
 
-Currently finishing my engineering degree at ESEO Angers
-and starting an apprenticeship at Michelin (Sept 2026)
-working on large-scale billing batch systems.
+Finishing my engineering degree at ESEO Angers, starting an apprenticeship at Michelin (Sept 2026) — large-scale billing batch systems.
 
-Previously built REST APIs at EDM-SA (Mali) — 
-digitalizing operational workflows for the national 
-electricity grid operator of Mali.
+Previously built REST APIs at EDM-SA — digitalizing operational workflows for a national utility operator.
 
-**What I'm working on:**
-→ Recon — mobile money reconciliation tool for SMEs
-  managing Wave, Orange Money & MTN MoMo payments
+Currently building:
+→ Recon — a mobile money reconciliation tool for SMEs managing multi-provider payment flows
 → Spring Batch systems at scale (Michelin, Sept 2026)
-
-**Why this:**
-I grew up in Mali, have family in Côte d'Ivoire.
-I've seen what broken payment infrastructure costs
-small businesses. I'm building the tool I wish existed.
 
 ---
 
